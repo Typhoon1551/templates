@@ -105,7 +105,7 @@ readInput = lines <$> readFile "input.txt"
 PART = """\
 module Main (main) where
 
-import AoC (readInput)
+import AoC
 
 main :: IO ()
 main = do
